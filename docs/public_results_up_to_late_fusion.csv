@@ -1,0 +1,7 @@
+model,modality,auroc,auprc,accuracy,f1,notes
+Structured LR,Structured,0.6306,0.4420,0.6076,0.4808,baseline
+Structured XGBoost,Structured,0.6493,0.4730,0.6210,0.4985,baseline
+TF-IDF + LR,Text,0.6583,0.4887,0.6284,0.4995,baseline
+ClinicalBERT sliding-window,Text,0.6585,0.4892,0.6380,0.4907,best text baseline
+Early Fusion BERT + Structured MLP,Fusion,0.6836,0.5237,0.5766,0.5345,multimodal baseline
+Late Fusion LR over base probabilities,Fusion,0.6906,0.5297,0.6042,0.5397,public second-best model

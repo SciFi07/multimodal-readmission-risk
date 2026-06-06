@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+.claude/
+.codex
+.codex/
+
+data/*
+!data/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+results/*
+
+# Private final/research artifacts: do not publish before paper submission.
+final_stacking_ensemble*.py
+final_meta_average.py
+build_final_pptx.py
+step13_interpretability.py
+step14_final_results.py
+step12_calibration_deployment.py
+Group_06_Final_Presentation.pptx
+
+# Advanced fusion variants used as private stack/base experiments.
+train_bert_lgbm_fusion.py
+extract_multi_pool_lgbm.py
+extract_sliding_embeddings_lgbm.py
